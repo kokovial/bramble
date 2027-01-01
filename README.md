@@ -178,7 +178,7 @@ This repo doubles as a plugin marketplace bundling the MCP server plus a
 relay-to-your-human contract):
 
 ```sh
-/plugin marketplace add wevial/bramble
+/plugin marketplace add kokovial/bramble
 /plugin install bramble@bramble
 ```
 
